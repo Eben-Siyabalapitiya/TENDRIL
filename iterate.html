@@ -3,18 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tendril V2, two axes and a stronger spine</title>
-<meta name="description" content="Phase two of Tendril. The same spiral rebuilt with a second axis, a reinforced base and more reach, then measured against the first one. By Eben Siyabalapitiya.">
-<meta property="og:title" content="Tendril V2, two axes and a stronger spine">
-<meta property="og:description" content="V1 curled left and right. V2 adds a third direction, a stronger base and a longer arm, and this time there are numbers.">
+<title>Tendril, scaled back to grab anything</title>
+<meta name="description" content="Tendril is a printed arm that curls up when you pull a string, so the same arm can pick up something tiny or something wide. Built by Eben Siyabalapitiya.">
+<meta property="og:title" content="Tendril, scaled back to grab anything">
+<meta property="og:description" content="The three direction build broke, so I went back to two directions and made one arm that picks up a screw or a roll of tape.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://tendril-arm.vercel.app/iterate.html">
-<meta property="og:image" content="https://tendril-arm.vercel.app/media/og-iterate.jpg">
+<meta property="og:image" content="https://tendril-arm.vercel.app/media/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Tendril V2, a printed spiral arm that curls on two axes">
+<meta property="og:image:alt" content="Tendril, a printed arm that curls up when you pull a string">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://tendril-arm.vercel.app/media/og-iterate.jpg">
+<meta name="twitter:image" content="https://tendril-arm.vercel.app/media/og.jpg">
 <meta name="theme-color" content="#111110">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -36,10 +36,8 @@
     </a>
 
     <nav>
-      <a href="#changes">What changed</a>
-      <a href="#model">3D model</a>
-      <a href="#log">Iterate log</a>
-      <a href="#tests">Tests</a>
+      <a href="#how">How it works</a>
+      <a href="#build">Build log</a>
       <a href="https://github.com/Eben-Siyabalapitiya/TENDRIL">GitHub</a>
     </nav>
   </div>
@@ -70,14 +68,14 @@
           <span class="tks-rule" aria-hidden="true"></span>
           <span class="tks-label">Focus<i>02</i></span>
         </div>
-        <p class="eyebrow reveal">Phase two, the version that pushes back</p>
+        <p class="eyebrow reveal">A printed arm that grabs anything</p>
         <h1 class="wordmark" aria-label="Tendril">
           <span>T</span><span>E</span><span>N</span><span>D</span><span>R</span><span>I</span><span>L</span>
         </h1>
         <div class="hero-foot">
-          <p class="lede reveal">V1 curled left and right and that was the whole range. V2 adds a second axis, so there is a third direction it can close in, a reinforced base where the first one cracked, and a longer arm that reaches further around. This time it gets measured instead of described.</p>
-          <a class="hero-cta reveal" href="#changes">
-            <span>See what changed</span>
+          <p class="lede reveal">The three direction build broke, so I went back to two directions and made it grab anything. It curls up when you pull a string, wrapping tight at the tip and wide at the base at the same time. The same arm picks up something small like a screw or something fat like a roll of tape.</p>
+          <a class="hero-cta reveal" href="#flat">
+            <span>Watch it work</span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
           </a>
         </div>
@@ -86,220 +84,104 @@
 
     <figure class="hero-media reveal">
       <div class="video-frame" data-video>
-        <video playsinline muted loop controls preload="metadata" poster="media/poster-v2.jpg">
-          <source src="media/v2-demo.mp4" type="video/mp4">
+        <video playsinline controls preload="metadata" poster="media/poster.jpg">
+          <source src="media/demo.mp4" type="video/mp4">
         </video>
         <div class="video-fallback">
-          <p>V2 demo goes here</p>
-          <span>drop <code>v2-demo.mp4</code> into <code>/media</code></span>
+          <p>Demo video goes here</p>
+          <span>drop <code>demo.mp4</code> into <code>/media</code></span>
         </div>
       </div>
-      <figcaption class="shell">The second arm, closing on the new axis. Same string, same one-piece print.</figcaption>
+      <figcaption class="shell">What it is, how the string folds it shut, and what broke the first time. Sound on.</figcaption>
     </figure>
 
     <div class="shell">
       <ul class="facts reveal">
-        <li><span>Version</span><strong>V2</strong></li>
-        <li><span>Axes</span><strong>Two</strong></li>
-        <li><span>Curl directions</span><strong>Three</strong></li>
-        <li><span>Length</span><strong>Longer than V1</strong></li>
+        <li><span>Version</span><strong>Iterate</strong></li>
+        <li><span>Material</span><strong>PLA</strong></li>
+        <li><span>Length</span><strong>About five inches</strong></li>
+        <li><span>Print time</span><strong>2.3 hours</strong></li>
+        <li><span>Plastic</span><strong>9 g arm, 25 g total</strong></li>
         <li><span>Control</span><strong>String, by hand</strong></li>
       </ul>
     </div>
   </section>
 
-  <!-- ─────────────────────────── what changed ─────────────────────────── -->
-  <section class="section" id="changes">
+  <!-- ─────────────────────────── idea ─────────────────────────── -->
+  <section class="section" id="how">
     <div class="shell">
       <header class="section-head reveal">
-        <p class="eyebrow"><i>01</i> What changed</p>
-        <h2>Three things,<br>on purpose</h2>
+        <p class="eyebrow"><i>01</i> The idea</p>
+        <h2>Why a spiral,<br>and not a claw</h2>
       </header>
 
       <div class="read">
-        <p class="reveal">The first arm worked, which is the only reason there is a second one. Phase one ended with a list of things it could not do, and the useful part of that list was short enough to actually attack.</p>
-        <p class="pull reveal">Pick the things that were actually missing, not the things that were easy.</p>
-        <p class="reveal">So V2 is not a redraw. It is the same spiral with three specific changes, and each one has a reason that came out of breaking the first one.</p>
+        <p class="reveal">A normal gripper is only good at one size. Jaws big enough for a bottle will crush a marble, and jaws sized for a marble cannot reach around a bottle. You end up building a different gripper for every job.</p>
+        <p class="pull reveal">A spiral does not really have a size.</p>
+        <p class="reveal">It is tight in the middle and keeps opening out as it goes, and the shape stays the same the whole way, just bigger. So when the arm curls into one, it is making a small loop and a big loop at once, and the object ends up in whichever part of it fits.</p>
       </div>
 
-      <ol class="phase-rail">
-        <li class="reveal">
-          <span class="tag">01 Axis</span>
-          <h3>A second axis</h3>
-          <p>V1 had one plane and one string, so it curled left and right and nothing else. V2 carries a second channel running at an angle to the first, which gives it a third direction to close in instead of being stuck flat.</p>
-        </li>
-        <li class="reveal">
-          <span class="tag">02 Strength</span>
-          <h3>Stronger where it broke</h3>
-          <p>The first print snapped at the base, and the fillet fixed the crack without adding any material. V2 goes further and thickens the lower segments, because that joint carries the whole arm and now it carries a longer one.</p>
-        </li>
-        <li class="reveal">
-          <span class="tag">03 Reach</span>
-          <h3>A longer arm</h3>
-          <p>More segments means more turns in the spiral, which means a wider outer loop and more surface touching the object. It also means more plastic for the base to hold up, which is the part that has to be tested rather than assumed.</p>
-        </li>
-      </ol>
+      <div class="pair">
+        <figure class="drawing reveal" data-from="left">
+          <img src="media/diagram.svg" alt="The arm straight as printed, and the same arm curled into a spiral when the string is pulled">
+          <figcaption>Drawn flat, and the same arm once the string is pulled. The orange line is the string.</figcaption>
+        </figure>
+        <figure class="photo reveal" data-from="right">
+          <img src="media/arm.jpg" alt="The printed arm laid out flat on a cutting mat, segments getting smaller toward the tip" loading="lazy">
+          <figcaption>And printed. Same taper, same gaps between every segment.</figcaption>
+        </figure>
+      </div>
+
+      <div class="split">
+        <article class="note reveal" data-from="left">
+          <h3>Every segment is a copy</h3>
+          <p>Each one is the same shape as the one before it, a little smaller every time, with a V-shaped gap cut between each pair. Pull, and all those gaps close together, and the arm settles into the spiral on its own.</p>
+        </article>
+        <article class="note reveal" data-from="right">
+          <h3>The string sits off to one side</h3>
+          <p>It runs through a channel inside the arm, closer to the inner edge than the outer one. That is the whole trick. Pulling it folds the joints shut instead of squeezing the arm lengthwise, and the tip closes first because there is less plastic up there to fight it.</p>
+        </article>
+      </div>
     </div>
   </section>
 
-  <!-- ──────────────────── the new axis ──────────────────── -->
-  <section class="section alt" id="axis">
-    <div class="shell offset-grid">
-      <div class="offset-copy reveal" data-from="left">
-        <p class="eyebrow"><i>02</i> The new direction</p>
-        <h2>It closes a third way</h2>
-        <p>Left and right were already there. The second channel adds a direction the first arm could not reach at all, so the arm can come at an object from somewhere other than straight on.</p>
-        <p>Two strings means two things to pull, and working out whether that is one hand or two is part of what this phase is for.</p>
-      </div>
-      <figure class="offset-media reveal" data-from="right">
+  <!-- ──────────────────── clip: flat pickup ──────────────────── -->
+  <section class="section alt" id="flat">
+    <div class="shell">
+      <header class="section-head reveal">
+        <p class="eyebrow"><i>02</i> Flat on the desk</p>
+        <h2>The one I was not sure would work</h2>
+        <p class="sub">A roll of tape lying flat has almost nothing to hold on to. There is no edge to pinch, so a normal gripper just pushes it around the desk. The arm gets under the edge and closes around it instead, reshaping itself against the desk as it curls.</p>
+      </header>
+      <figure class="clip reveal">
         <div class="video-frame" data-video>
-          <video playsinline muted loop controls preload="metadata" poster="media/poster-v2-axis.jpg">
-            <source src="media/v2-third-axis.mp4" type="video/mp4">
+          <video playsinline muted loop controls preload="metadata" poster="media/poster-flat.jpg">
+            <source src="media/flat-pickup.mp4" type="video/mp4">
           </video>
           <div class="video-fallback">
             <p>Video goes here</p>
-            <span>drop <code>v2-third-axis.mp4</code> into <code>/media</code></span>
+            <span>drop <code>flat-pickup.mp4</code> into <code>/media</code></span>
           </div>
         </div>
       </figure>
     </div>
   </section>
 
-  <!-- ──────────────────── the model ──────────────────── -->
-  <section class="section" id="model">
-    <div class="shell">
-      <header class="section-head reveal">
-        <p class="eyebrow"><i>03</i> The model</p>
-        <h2>Turn it over<br>yourself</h2>
-        <p class="sub">This is the actual CAD, not a picture of it. Drag to spin it, scroll to zoom, and switch parts on the right. Every measurement below was read straight off the geometry.</p>
-      </header>
-
-      <div class="model reveal" data-viewer>
-        <div class="viewer-stage">
-          <canvas></canvas>
-          <img class="viewer-still" src="media/cad/full-arm.jpg" alt="The full tentacle arm, 354 mm of tapering segments" loading="lazy">
-          <p class="viewer-hint"><span>drag to turn</span><span>then scroll to zoom</span></p>
-          <div class="viewer-bar" aria-hidden="true"></div>
-        </div>
-
-        <div class="viewer-side">
-          <p class="viewer-label">Parts</p>
-          <div class="viewer-parts" role="group" aria-label="Choose a part">
-            <button type="button" data-part="arm" class="is-on">Full arm</button>
-            <button type="button" data-part="tip-half">Tip half</button>
-            <button type="button" data-part="base-half">Base half</button>
-            <button type="button" data-part="rings-20">Guide rings</button>
-            <button type="button" data-part="handle">Handle</button>
-          </div>
-
-          <dl class="viewer-spec">
-            <dt>Bounding size</dt>
-            <dd data-dims>354.4 × 33.1 × 28.8 mm</dd>
-            <dt>What it is</dt>
-            <dd data-note>Both halves joined at the seam, tip to base.</dd>
-          </dl>
-
-          <div class="viewer-tools">
-            <button type="button" data-tool="spin" aria-pressed="false">Spin</button>
-            <button type="button" data-tool="edges" aria-pressed="true" class="is-on">Edges</button>
-            <button type="button" data-tool="reset">Reset</button>
-          </div>
-        </div>
-      </div>
-
-      <div class="curl reveal" data-curl>
-        <div class="curl-stage">
-          <canvas></canvas>
-          <p class="viewer-hint"><span>pick a direction, drag the slider</span></p>
-        </div>
-
-        <div class="viewer-side">
-          <p class="viewer-label">The curl</p>
-          <p class="curl-copy">Eighteen segments, each one 92.4% of the length of the one before it. Pull a string and every V gap folds by the same angle at once, so the arm rolls into a spiral instead of hinging in one place.</p>
-
-          <div class="curl-dirs" role="group" aria-label="Which way it closes">
-            <button type="button" data-dir="left" class="is-on" aria-pressed="true">Left</button>
-            <button type="button" data-dir="right" aria-pressed="false">Right</button>
-            <button type="button" data-dir="second" aria-pressed="false">Second axis</button>
-          </div>
-
-          <label class="curl-slider">
-            <span>Flat</span>
-            <input type="range" min="0" max="100" value="0" aria-label="How far the arm is curled">
-            <span>Closed</span>
-          </label>
-
-          <dl class="viewer-spec curl-spec">
-            <dt>Each joint</dt>
-            <dd data-joint>0.0°</dd>
-            <dt>Total wrap</dt>
-            <dd data-wrap>0°</dd>
-          </dl>
-          <p class="curl-plane" data-plane>Channel one · 0°</p>
-        </div>
-      </div>
-
-      <div class="read" style="margin-top:2.5rem">
-        <p class="reveal">The arm prints in two halves because 354 mm will not fit on the bed in one go, and the two meet at a seam where both ends are the same 20.7 × 17.9 mm. That seam is the only joint in the whole thing that is not a living hinge.</p>
-        <p class="reveal">The sketch above it is the same geometry solved live, not a video of one, drawn from the numbers in <code>make_diagram.py</code>. Eighteen joints folding 18° each is 324° of wrap by the time it is shut, whichever way it closes. The first channel gives the two directions V1 already had; the second one runs square to it, at 90°, and adds the third.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ──────────────────── parts ──────────────────── -->
-  <section class="section alt" id="parts">
-    <div class="shell">
-      <header class="section-head reveal">
-        <p class="eyebrow"><i>04</i> 3D model parts</p>
-        <h2>Four files,<br>one arm</h2>
-        <p class="sub">What comes off the bed, and what each piece is for.</p>
-      </header>
-
-      <ul class="parts reveal">
-        <li>
-          <figure><img src="media/cad/tip-half.jpg" alt="The tip half of the arm" loading="lazy"></figure>
-          <h3>Tip half</h3>
-          <p class="part-dim">186.3 × 20.7 × 17.9 mm</p>
-          <p>The thin end. Each segment is a shrunk copy of the one before it, down to a tip small enough that printing it any smaller stops being worth it.</p>
-        </li>
-        <li>
-          <figure><img src="media/cad/base-half.jpg" alt="The base half of the arm" loading="lazy"></figure>
-          <h3>Base half</h3>
-          <p class="part-dim">168.1 × 33.1 × 28.8 mm</p>
-          <p>The end that holds everything up, and the end that snapped on V1. Fewer, fatter segments, and the one place where adding material actually matters.</p>
-        </li>
-        <li>
-          <figure><img src="media/cad/handle.jpg" alt="The manual handle adapter" loading="lazy"></figure>
-          <h3>Handle</h3>
-          <p class="part-dim">24.0 × 53.0 × 35.0 mm</p>
-          <p>The manual adapter. No motor anywhere in this build, so this block and a finger are the whole actuator.</p>
-        </li>
-        <li>
-          <figure><img src="media/cad/rings-20.jpg" alt="The three guide rings on their plate" loading="lazy"></figure>
-          <h3>Guide rings</h3>
-          <p class="part-dim">100.0 × 30.0 × 15.0 mm</p>
-          <p>Three rings on one plate, 20 mm bore. The string threads through these, which is what keeps it pinned against the body instead of pulling straight.</p>
-        </li>
-      </ul>
-
-      <p class="source-note reveal">These are the reference parts this build started from, exported as STEP and tessellated for the browser. The V2 geometry is being drawn in Onshape and goes here once it prints.</p>
-    </div>
-  </section>
-
-  <!-- ─────────────────────────── iterate log ─────────────────────────── -->
-  <section class="section" id="log">
+  <!-- ─────────────────────────── build log ─────────────────────────── -->
+  <section class="section" id="build">
     <div class="shell log-layout">
       <aside class="log-rail">
         <div class="log-rail-inner">
-          <p class="eyebrow"><i>05</i> Iterate log</p>
-          <h2>What the<br>second one took</h2>
-          <p class="sub">Phase one was finding out what the write-up left out. This one is finding out what the first arm left out.</p>
+          <p class="eyebrow"><i>03</i> Build log</p>
+          <h2>What it<br>actually took</h2>
+          <p class="sub">On paper this looks like it is just a shape. Most of the real work has been the stuff the shape does not tell you.</p>
           <ol class="rail-steps" aria-hidden="true">
-            <li data-step="1"><span>01</span> Two channels, one body</li>
-            <li data-step="2"><span>02</span> Where the second one goes</li>
-            <li data-step="3"><span>03</span> Thickening the base</li>
-            <li data-step="4"><span>04</span> Adding segments</li>
-            <li data-step="5"><span>05</span> What it cost</li>
+            <li data-step="1"><span>01</span> Two ways of drawing it</li>
+            <li data-step="2"><span>02</span> A hole down the middle</li>
+            <li data-step="3"><span>03</span> It snapped at the base</li>
+            <li data-step="4"><span>04</span> The fix</li>
+            <li data-step="5"><span>05</span> Rings on the string</li>
+            <li data-step="6"><span>06</span> Something to hold it by</li>
           </ol>
         </div>
       </aside>
@@ -307,73 +189,70 @@
       <ol class="log">
         <li class="reveal">
           <div class="log-text">
-            <h3>Two channels, one body</h3>
-            <p>The whole trick in V1 was that the string sat off to one side, so pulling folded the joints instead of squashing the arm. A second axis means a second channel with its own offset, in the same piece of plastic, without the two of them running into each other.</p>
+            <h3>Two ways of drawing it</h3>
+            <p>The first thing I tried was writing a script that builds the arm for you, since the moment you change the curl even a little, every segment changes with it. That worked and it was a good way to understand the shape, but the version that actually got printed is modelled in Onshape. The script stayed as a test and a way to check my numbers.</p>
           </div>
         </li>
         <li class="reveal">
           <div class="log-text">
-            <h3>Where the second one goes</h3>
-            <p>Lining one channel up through segments that are all different sizes already took a few goes. Doing it twice, at an angle to each other, in a part that still has to come off the bed in one piece, is the part of this phase that lives in CAD.</p>
+            <h3>Getting a hole down the middle</h3>
+            <p>The string has to run through the inside of the arm, and it has to sit closer to one edge than the other or the thing will not fold. Lining that channel up through every segment, while each segment is a different size, took a few goes in CAD before it came out straight.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <div class="log-text">
+            <h3>The first one snapped at the base</h3>
+            <p>The first print curled fine for a few pulls and then snapped at the very bottom. Makes sense looking back. The bottom joint is holding the whole arm, so everything you pull ends up loaded onto that one thin piece of plastic, and it had a sharp corner in it, which is exactly where a crack likes to start.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <div class="log-text">
+            <h3>Fixing it with a bigger fillet</h3>
+            <p>Looked up how other people deal with this and the answer was the same everywhere: never leave a sharp inside corner where the load is. So I rounded out the bottom of every gap instead of letting them come to a point. Same arm, same curl, the stress just has somewhere to spread instead of all landing on one line. The second print has held up.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <div class="log-text">
+            <h3>Rings on the string</h3>
+            <p>Pulling a bare string with your fingers is awkward and you lose track of how far you have gone. So I printed a ring for each end, one for closing and one for opening. A finger in each ring and you can work the arm properly, which made testing way quicker and means I can feel exactly how hard it is pulling.</p>
           </div>
           <figure class="shot">
-            <img src="media/v2-arm.jpg" alt="The V2 arm printed flat, next to V1 for comparison" loading="lazy">
-            <div class="shot-ph">drop <code>v2-arm.jpg</code> into <code>/media</code></div>
+            <img src="media/rings.jpg" alt="Two printed rings tied to the ends of the string" loading="lazy">
           </figure>
         </li>
         <li class="reveal">
           <div class="log-text">
-            <h3>Thickening the base</h3>
-            <p>The fillet stopped V1 cracking, but it did not add any plastic, it just stopped the load piling onto one line. A longer arm puts more on that joint, so the lower segments get thicker as well. Whether that was enough is a test, not an opinion.</p>
+            <h3>Something to hold it by</h3>
+            <p>Holding the arm itself while pulling the string does not work. You end up fighting your own grip, and squeezing the segments changes how it curls. So there is a handle the whole thing mounts onto. You hold that, the arm stays free, and both hands are doing one job each instead of three.</p>
           </div>
           <figure class="shot">
-            <img src="media/v2-base.jpg" alt="The reinforced base of the V2 arm" loading="lazy">
-            <div class="shot-ph">drop <code>v2-base.jpg</code> into <code>/media</code></div>
+            <img src="media/handle.jpg" alt="The printed handle the arm mounts onto" loading="lazy">
           </figure>
-        </li>
-        <li class="reveal">
-          <div class="log-text">
-            <h3>Adding segments</h3>
-            <p>Every segment is still a scaled copy of the one before it, so making the arm longer is a question of how many turns the spiral gets before the tip is too thin to be worth printing. More turns is more wrap, up to the point where the tip stops springing back.</p>
-          </div>
-        </li>
-        <li class="reveal">
-          <div class="log-text">
-            <h3>What it cost</h3>
-            <p>Longer and thicker means heavier and a longer print, and two channels means two strings to pull. None of that is free, and writing down what got worse is as much a part of this phase as writing down what got better.</p>
-          </div>
         </li>
       </ol>
     </div>
   </section>
 
-  <!-- ─────────────────────────── tests ─────────────────────────── -->
-  <section class="section alt" id="tests">
-    <div class="shell">
-      <header class="section-head reveal">
-        <p class="eyebrow"><i>06</i> Tests</p>
-        <h2>Proving it got better,<br>not saying it did</h2>
-        <p class="sub">Phase one ended with me knowing it worked because I watched it work. That is not enough to claim V2 is an improvement, so this is the part with numbers in it. These fill in as the tests get run.</p>
-      </header>
-
-      <ul class="facts reveal">
-        <li><span>Grip range ratio</span><strong>TBD</strong></li>
-        <li><span>Pull-out force</span><strong>TBD</strong></li>
-        <li><span>Cycles to failure</span><strong>TBD</strong></li>
-        <li><span>Success rate</span><strong>TBD</strong></li>
-        <li><span>Max payload</span><strong>TBD</strong></li>
-      </ul>
-
-      <div class="split">
-        <article class="note reveal" data-from="left">
-          <h3>How it gets measured</h3>
-          <p>Printed test cylinders in a set of sizes, a fixed approach position so every attempt starts the same way, and ten tries per object instead of one good one. Grip gets measured by pulling the object back out and recording the force it let go at, which is the number that actually matters.</p>
-        </article>
-        <article class="note reveal" data-from="right">
-          <h3>Against a frozen V1</h3>
-          <p>A spare V1 printed and left unused, so there is something to compare against that has not been worn out by a term of demos. Same tests, same objects, same order. Anything V2 claims has to beat a number, not a memory.</p>
-        </article>
+  <!-- ──────────────────── second clip: both directions ──────────────────── -->
+  <section class="section alt" id="both">
+    <div class="shell offset-grid">
+      <div class="offset-copy reveal" data-from="left">
+        <p class="eyebrow"><i>04</i> Either direction</p>
+        <h2>It curls both ways</h2>
+        <p>Left or right, it holds the same, so you are not stuck approaching an object from one side.</p>
+        <p>Up and down is what I tried in the <a href="/">build</a>, and it broke. This version sticks to two directions and does them properly.</p>
       </div>
+      <figure class="offset-media reveal" data-from="right">
+        <div class="video-frame" data-video>
+          <video playsinline muted loop controls preload="metadata" poster="media/poster-both.jpg">
+            <source src="media/both-ways.mp4" type="video/mp4">
+          </video>
+          <div class="video-fallback">
+            <p>Video goes here</p>
+            <span>drop <code>both-ways.mp4</code> into <code>/media</code></span>
+          </div>
+        </div>
+      </figure>
     </div>
   </section>
 
@@ -381,17 +260,17 @@
   <section class="section" id="next">
     <div class="shell">
       <header class="section-head reveal">
-        <p class="eyebrow"><i>07</i> Still missing</p>
-        <h2>What V2 does not fix</h2>
+        <p class="eyebrow"><i>05</i> Where it goes</p>
+        <h2>What it is good for,<br>and what is missing</h2>
       </header>
       <div class="split">
         <article class="note reveal" data-from="left">
-          <h3>Still pulled by hand</h3>
-          <p>Two axes and a stronger base do not change the fact that a finger is the actuator. Every pull is a slightly different pull, which is a problem for a demo and a worse problem for a measurement. Driving it properly is the obvious next thing.</p>
+          <h3>What a shape like this is good at</h3>
+          <p>Anything awkward. Things that are round, uneven, fragile, or sitting flat with no edge to grab. A claw has to be aimed and sized for the object, and this does not, so one arm covers a whole range of shapes that would otherwise need their own tool. It also spreads its grip over a lot of surface instead of pinching two points, so it holds without crushing.</p>
         </article>
         <article class="note reveal" data-from="right">
-          <h3>Still no idea how hard it grips</h3>
-          <p>There is no sensing anywhere on the arm, so grip force is whatever my hand decided it was that time. Until there is something reading the tendon, the arm cannot hold a marble and a bottle at a known, equal force, which is the thing the spiral should be good at.</p>
+          <h3>What it cannot do yet</h3>
+          <p>It only curls in one plane. I tried adding a second one in the build and it broke, so that comes back later, one change at a time. After that, pulling the string by hand is the limit. Driving it properly instead of by finger is what would turn it from something I demo on a desk into something that could actually sit on the end of an arm.</p>
         </article>
       </div>
     </div>
@@ -401,17 +280,17 @@
   <section class="section alt" id="phases">
     <div class="shell">
       <header class="section-head reveal">
-        <p class="eyebrow"><i>08</i> Where this is going</p>
+        <p class="eyebrow"><i>06</i> Where this is going</p>
         <h2>Three phases</h2>
-        <p class="sub">This is the second one. The last one gets added here when it happens.</p>
+        <p class="sub">This page is the iterate. The <a href="/">build</a> is where I tried a third direction and it broke, and the last one gets added when it happens.</p>
       </header>
       <ol class="phase-rail">
-        <li class="reveal">
+        <li class="reveal active">
           <span class="tag">Done</span>
           <h3><a href="/">Build</a></h3>
           <p>Rebuild something that already exists and find out what gets left out when people write it up. Print it, break it, fix it, get it picking things up.</p>
         </li>
-        <li class="reveal active">
+        <li class="reveal">
           <span class="tag">Now</span>
           <h3>Iterate</h3>
           <p>Take the version that works and push on it. Change things, test what actually holds, and get it better than where it started.</p>
@@ -430,21 +309,11 @@
 <footer class="footer">
   <div class="shell footer-inner">
     <p class="footer-mark">Tendril</p>
-    <p class="footer-line">TKS Focus Project · Iterate V2<br><span>by Eben Siyabalapitiya</span></p>
+    <p class="footer-line">TKS Focus Project · Iterate<br><span>by Eben Siyabalapitiya</span></p>
     <p class="footer-link"><a href="https://github.com/Eben-Siyabalapitiya/TENDRIL">Source on GitHub</a></p>
   </div>
 </footer>
 
 <script src="script.js"></script>
-<script type="importmap">
-{
-  "imports": {
-    "three": "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js",
-    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"
-  }
-}
-</script>
-<script type="module" src="viewer.js"></script>
-<script src="curl.js" defer></script>
 </body>
 </html>
